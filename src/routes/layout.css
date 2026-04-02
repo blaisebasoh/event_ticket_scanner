@@ -1,0 +1,90 @@
+:root {
+	--bg-main: #f8fafc;
+	--bg-card: #ffffff;
+	--text-main: #0f172a;
+	--text-muted: #64748b;
+	--accent: #6366f1;
+	--accent-hover: #4f46e5;
+	--success: #10b981;
+	--warning: #f59e0b;
+	--error: #ef4444;
+	--border: #e2e8f0;
+	--shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+	--shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+	--font-sans: 'Outfit', 'Inter', system-ui, sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;900&family=Inter:wght@400;500;600&display=swap');
+
+*, *::before, *::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+html, body {
+	background-color: var(--bg-main);
+	color: var(--text-main);
+	font-family: var(--font-sans);
+	min-height: 100dvh;
+	-webkit-font-smoothing: antialiased;
+}
+
+/* Global Transition */
+* {
+	transition: background-color 0.2s, border-color 0.2s, color 0.1s;
+}
+
+/* Base Layout Container */
+.container {
+	/* max-width: 800px; */
+	margin: 0 auto;
+	padding: 0 1rem;
+}
+
+/* Professional Card Base */
+.card {
+	background: var(--bg-card);
+	border: 1px solid var(--border);
+	border-radius: 12px;
+	box-shadow: var(--shadow-sm);
+	padding: 1.5rem;
+}
+
+/* Button Base */
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0.625rem 1.25rem;
+	font-weight: 600;
+	font-size: 0.875rem;
+	border-radius: 8px;
+	cursor: pointer;
+	border: 1px solid transparent;
+	transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary {
+	background: var(--accent);
+	color: white;
+}
+
+.btn-primary:hover {
+	background: var(--accent-hover);
+	transform: translateY(-1px);
+	box-shadow: 0 4px 12px rgb(99 102 241 / 0.2);
+}
+
+.btn-outline {
+	background: transparent;
+	border: 1px solid var(--border);
+	color: var(--text-main);
+}
+
+.btn-outline:hover {
+	background: #f1f5f9;
+	border-color: var(--text-muted);
+}
+
+
